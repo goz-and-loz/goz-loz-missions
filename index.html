@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=5">
+<title>المهمات الست</title>
+<meta name="description" content="ست ألعاب قصيرة لطفل 7 سنين: تركيز، اندفاع، ذاكرة، تهدئة، ترتيب، حركة. من غير نت ومن غير إعلانات.">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="المهمات الست">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="screen is-active" id="s-home">
+    <header class="home-head">
+      <div class="brand">
+        <h1>المهمات الست</h1>
+        <p>6 ألعاب قصيرة، كل واحدة بتدرّب حاجة</p>
+      </div>
+      <button class="icon-btn" id="btn-mute" aria-label="الصوت">🔊</button>
+    </header>
+    <div class="mission-grid" id="mission-grid"></div>
+    <button class="report-btn" id="btn-report">📋 تقرير ولي الأمر</button>
+    <p class="tiny-note">بيتقال إن اللعب 5 دقايق كل يوم أحسن من مرة طويلة.</p>
+  </section>
+
+  <!-- ============ PLAY ============ -->
+  <section class="screen" id="s-play">
+    <header class="play-head">
+      <button class="icon-btn" id="btn-exit" aria-label="خروج">✕</button>
+      <div class="play-mid">
+        <div class="play-title" id="play-title">&nbsp;</div>
+        <div class="bar"><i id="play-bar"></i></div>
+      </div>
+      <button class="icon-btn" id="btn-mute2" aria-label="الصوت">🔊</button>
+    </header>
+    <div class="play-area" id="play-area"></div>
+  </section>
+
+  <!-- ============ RESULT ============ -->
+  <section class="screen" id="s-result">
+    <div class="result-wrap">
+      <div class="result-emoji" id="res-emoji">🎉</div>
+      <h2 id="res-title">خلصت!</h2>
+      <div class="stars" id="res-stars">
+        <span>★</span><span>★</span><span>★</span>
+      </div>
+      <p class="res-line" id="res-line"></p>
+      <div class="res-actions">
+        <button class="btn primary" id="btn-again">العب تاني</button>
+        <button class="btn" id="btn-home">المهمات</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REPORT ============ -->
+  <section class="screen" id="s-report">
+    <header class="play-head">
+      <button class="icon-btn" id="btn-report-back" aria-label="رجوع">→</button>
+      <div class="play-mid"><div class="play-title">تقرير ولي الأمر</div></div>
+      <span class="head-spacer"></span>
+    </header>
+    <div class="report-body" id="report-body"></div>
+  </section>
+
+</div>
+
+<script>window.MISSIONS = {};</script>
+<script src="./app.js"></script>
+<script src="./m1.js"></script>
+<script src="./m2.js"></script>
+<script src="./m3.js"></script>
+<script src="./m4.js"></script>
+<script src="./m5.js"></script>
+<script src="./m6.js"></script>
+</body>
+</html>
